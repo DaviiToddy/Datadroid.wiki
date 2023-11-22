@@ -1,0 +1,12 @@
+### Historia:
+- ### Resumo:
+    - *Um robo chamado datadroid acaba parando na porta de um humano para fugir da guerra que estava havendo.*
+
+- ### Introdução: 
+    - *Um explorador encontra um robô avançado com consciência danificado em sua porta, o robo estava sendo perseguido pois estava aconteçendo uma guerra entre cyborgs e androids, este robo não pertência a nenhuma desses clã, porem ele era o unico diferente ali, ele pede pra que vc ajude-o a sobreviver é escapar, assim vc terá que lutar e defender o robo datadroid.*
+
+- ### Final:
+    - *Você está GRAVEMENTE ferido enquanto vários Androids/Cyborgs formaram uma aliança para matá-lo, voce corre e encontra uma cápsula, a cápsula se abre e sai um corpo de um humano se decompondo mais, ainda vivo, ao escutar a voz do homem o HD antigo de datadroid começa a soltar um holograma das lembranças desse humano, logo voce percebe um buraco embaixo da cápsula e aproveita e entra, lá em baixo voce percebe que nao e uma caverna e sim um grande avião de guerra, voce consegue pilota-lo, cyborgs e androids jogam várias bombas em cima de voces, porém os cyborgs evoluíram tanto que podem voar, eles subiram no avião e começaram a destruir, porém datadroid pula do avião e tira eles de lá logo ele fala pro player ativar a Bomba: Sim() Ou Não() caso escolha Sim, você mata todos os cyborgs/androids junto com datadroid, a nave desce e você vê datadroid totalmente destruído,ele fala que não existe mais nenhum humano no mundo exceto você pois todos morreram,assim datadroid “morre” logo aparece um PENDRIVE portando a consciência de datadroid quando era um humano,o player passa a vida inteira sozinho tentando consertar datadroid, até o fim…. caso escolha Não os cyborgs/androids destroçam datadroid e o avião logo aparece um grupo de 6 humanos com armas muito poderosas assim, destruindo todos ali, você sai do avião tendo a perna esmagada, eles te ajudam e te implantam perna/braço mecânicos, logo você vê que datadroid está totalmente destruído você começa a chorar aos pés dele, assim você deixa-o lá e vai embora seguindo sua jornada sozinho, pois você não acha justo ter uma vida feliz enquanto datadroid não, se passa 62 anos você está à beira da morte, a população humana está voltando aos poucos você tem uma morte lenta,triste e sozinho…*
+
+- ### Conclusão:
+    - No Final do jogo o protagonista conhece novos humanos é os outros cyborgs é androids morreram, assim a era dos humanos voltaria de pouco em pouco..
