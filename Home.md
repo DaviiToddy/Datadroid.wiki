@@ -16,7 +16,7 @@ Top-down 2D onde você protege seu amigo robô "datadroid".
 
 ### Docs
 - [[Goals]]
-- [[History]]
+- [[Story]]
 - [[Characters]]
 - [[Concepts]]
 - [[Audio]]
