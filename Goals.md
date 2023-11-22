@@ -5,21 +5,23 @@
 - Exploração de Areas.
     
 ### **Mecânicas**:
-- Sistema de sobrevivencia
-- Tiro
-- Dash 2D roguelike
+`Tiro` <p>
+`Sistema de sobrevivencia` <p>
+`Dash-2D roguelike`
 
 ### **Arte**:
-- Futurista
-- PixelArt
+`Futurista` `PixelArt`
 
 ### **Deadline**:
 - 7 Meses
 
 ### **Ambientação**:
-- Apocalíptico
-- Cyberpunk
-- Vázio
+`Apocalíptico` `Cyberpunk` `Isolado`
+
+### **Estilos**:
+- `Cyberpunk`: _"Combina com a ideia geral do jogo"_
+- `Pixel-Art`: _"Escolhido por ser usado na maioria dos jogos 2d"_
+- `Instrumental`: _"Retrata bem o Ambiente/Temática Do jogo"_
 
 ### **Motivação**:
 - Lançar meu 1° jogo
