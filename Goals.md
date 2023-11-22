@@ -1,25 +1,25 @@
-> **Regras do jogo**:
+### **Regras do jogo**:
 - Temos que manter o Datadroid vivo é energizado.
 
-> **Elementos**:
+### **Elementos**:
 - Exploração de Areas.
     
-> **Mecânicas**:
+### **Mecânicas**:
 - Sistema de sobrevivencia
 - Tiro
 - Dash 2D roguelike
 
-> **Arte**:
+### **Arte**:
 - Futurista
 - PixelArt
 
-> **Deadline**:
+### **Deadline**:
 - 7 Meses
 
-> **Ambientação**:
+### **Ambientação**:
 - Apocalíptico
 - Cyberpunk
 - Vázio
 
-> **Motivação**:
+### **Motivação**:
 - Lançar meu 1° jogo
