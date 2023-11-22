@@ -14,6 +14,10 @@ Top-down 2D onde você protege seu amigo robô "datadroid".
     - _Recomendado: 4GB RAM_
 - **Armazenamento**: _350 MB de  armazenamento livre_
 
+### Referencias:
+- `Cyberwar` (História e estilo de mundo)
+- `Anno Mutationem` (Combate e estilo do mundo..)
+
 ### Docs
 - [[Goals]]
 - [[Story]]
